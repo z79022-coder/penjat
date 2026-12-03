@@ -1,0 +1,86 @@
+/* 
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/javascript.js to edit this template
+ */
+<script>
+        //variables de la paraula correcta, la lletra incorrecta i la vida.
+            var Paraula = "";
+            var Lletres = "";
+            var Vides = 7;
+            
+        //aquesta function és per a comprovar la lletra posada en l'input i posar-la en Paraules o Lletres.
+          function comprova() {
+        //valor a la lletra posada en l'input
+              var lletra = document.getElementById("lletra").value;
+              document.getElementById("lletra").value = "";
+        //totes les lletres seran minúscules
+              lletra = lletra.toLowerCase();
+              
+        //lleva tots els accents i dieresis
+              switch(lletra) {
+                case "á":
+                case "à":
+                    lletra="a";
+                    break;
+                case "é":
+                case "è":
+                    lletra="e";
+                    break;
+                case "í":
+                case "ï":
+                    lletra="i";
+                    break;
+                case "ó":
+                case "ò":
+                    lletra="o";
+                    break;
+                case "ú":
+                case "ü":
+                    lletra="u";
+                    break;
+                  
+           default:
+                  break;
+              }
+        //si la lletra és major o igual que la "a" i menor o igual que la "m" en valor ASCII o la "ç".
+              if (((lletra >= "a") && (lletra <= "m")) || (lletra == "ç") ) {
+        //t'alerta posant que has encertat
+                window.alert("Has encertat!");
+        //i posa la lletra en el div de Paraula perquè sàpigues quals has encertat.
+                Paraula = Paraula + lletra + " ";
+                document.getElementById("Paraula").innerHTML = Paraula;
+        //però si la lletra és major o igual que la "n" i menor o igual que la "z" en valor ASCII o la "ñ".      
+              } else   if ((lletra >= "n") && (lletra <= "z")  || (lletra == "ñ")) {
+        //t'alerta que has fallat, et posa la lletra en el div de Lletres perquè es vegi i et resta 1 vida.          
+                window.alert("Has fallat!");
+                
+                Lletres = Lletres + lletra + " ";
+                Vides = Vides - 1;
+                document.getElementById("Lletres").innerHTML = Lletres;
+                document.getElementById("Vides").innerHTML = "&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp" + Vides;
+                
+              }
+        //i si la lletra és un nombre o un caràcter especial t'alerta que no és valgut.   
+              else {
+                window.alert("Caràcter invalid");
+                
+              }
+        //t'alerta que has perdut i truca una function si les vides són menors o iguals que 0.      
+                if (Vides <= 0){
+                  window.alert("Has perdut");
+                  AturaTot();
+                }
+        //però si en la paraula hi ha 7 lletres correctes posades, truca una function i t'alerta que has guanyat.        
+                if (Paraula.length >= 14) {
+                  window.alert("Has guanyat");
+                  AturaTot();
+                }
+          }
+        //aquesta és la function utilitzada per a guanyar o perdre, desabilita l'input i el button de comprovar.  
+          function AturaTot() {
+              document.getElementById("lletra").disabled = true;
+              document.getElementById("comprovar").disabled = true;
+          }
+          
+        </script>
+
