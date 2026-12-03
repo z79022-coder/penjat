@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
+-->
+<html>
+     <head>
+        <title>Prototipo Penjat</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <script src="js/penjat.js" type="text/javascript"></script>
+     </head>
+    <body>
+        
+        <h1>Prototip Joc del Penjat</h1>
+        
+          <form>
+    <!--el input avon l'usuari posa la seva lletra.-->
+            <input type="text" id="lletra" name="lletra" maxLength="1" placeholder="Introduir lletra minúscula">
+            
+    <!--//el  botó que ha d'emprar l'usuari per comprovar la seva lletra introduïda.-->
+            <input type="button" id="comprovar" onclick="comprova()" value="Comprova">
+          </form>
+        
+    <!--es el div on les lletres encertades de l'usuari es projecten.-->
+        <h2>Paraula</h2>
+            <div id="Paraula">_ _ _ _ _ _ _</div>
+            
+    <!--es el div on es projecten les vides que té l'usuari. -->       
+        <h2>Vides</h2>
+            <div id="Vides">7</div>
+            
+    <!--es el div on les lletres fallades de l'usuari es projecten.-->
+        <h2>Lletres</h2>
+            <div id="Lletres">_ _ _ _ _ _ _</div>
+            
+            <h3>Crèdits:<a href="https://prosselloe.wordpress.com/2022/11/22/el-joc-del-penjat-on-scratch/">El joc del penjat on Scratch</a></h3>
+        
+    </body>
+</html>
