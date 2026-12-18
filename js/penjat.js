@@ -2,7 +2,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/javascript.js to edit this template
  */
-<script>
+
         //variables de la paraula correcta, la lletra incorrecta i la vida.
             var Paraula = "";
             var Lletres = "";
@@ -11,7 +11,7 @@
         //aquesta function és per a comprovar la lletra posada en l'input i posar-la en Paraules o Lletres.
           function comprova() {
         //valor a la lletra posada en l'input
-              var lletra = document.getElementById("lletra").value;
+              var  lletra = document.getElementById("lletra").value;
               document.getElementById("lletra").value = "";
         //totes les lletres seran minúscules
               lletra = lletra.toLowerCase();
@@ -82,5 +82,5 @@
               document.getElementById("comprovar").disabled = true;
           }
           
-        </script>
+        
 
