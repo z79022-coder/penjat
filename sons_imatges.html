@@ -8,19 +8,17 @@ Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this
         <title>Prototipo Penjat</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <script src="js/sons_imatges.js" type="text/javascript"></script>
+        <script src="js/sons_imatges.js" type="text/javascript">
+    //pots comprovar amb el ENTER.    
+  </script>
+        <link href="css/sons_imatges.css" rel="stylesheet" type="text/css"/>
      </head>
     <!--quan carrega la pàgina, fa un so mystery, posa en el style un background.--> 
-    <body onload="setTimeout(AmagaImg, 1000);document.getElementById('mystery').play();"
+    <body onload="setTimeout(AmagaImg, 1000);
+          document.getElementById('mystery').play();"
           style="background-image:url('img/Desert.png'); 
           background-repeat: no-repeat; background-size:640px 480px;">
-        <script>
-    //pots comprovar amb el ENTER.    
-    window.onkeypress = function(evObject) {
-                if (evObject.keyCode === 13) { comprova();}
-            }
-            
-        </script> 
+        
         
         <h1>Prototip Joc del Penjat</h1>
     <table>
@@ -67,7 +65,21 @@ Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this
             
             <h3>Crèdits:<a href="https://prosselloe.wordpress.com/2022/11/22/el-joc-del-penjat-on-scratch/">
                     El joc del penjat on Scratch</a></h3>
-            
+        
+        <div id="Guia">
+            <img src="img/disfraz3.png" id="disfraz3"
+                 style="width:86px;height:90px;"
+                 title="Hola, soc en Pep Gonella i seré
+         el teu Moix Guia, perquè
+         els cans no tenen set vides!">
+            <img src="img/disfraz2.png" id="disfraz2"
+                 style="width:86px;height:90px;"
+                 title="Has encertat!">
+            <img src="img/disfraz1.png" id="disfraz1"
+                 style="width:86px;height:90px;"
+                 title="Has fallat!">
+        </div>
+        
         <div id="Audios">
             <audio id="mystery">            <source src="aud/mystery.mp3" type="audio/mpeg"></audio>
             <audio id="clock_ticking">      <source src="aud/clock_ticking.mp3" type="audio/mpeg"></audio>
